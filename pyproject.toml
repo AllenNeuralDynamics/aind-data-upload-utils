@@ -23,7 +23,8 @@ dependencies = [
     'boto3',
     'requests',
     'python-json-logger',
-    'PyYAML'
+    'PyYAML',
+    'aind-data-access-api>=1.10.1,<2'
 ]
 
 [project.optional-dependencies]
